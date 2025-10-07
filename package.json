@@ -1,0 +1,17 @@
+{
+  "name": "discord-key-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for KEYSYS",
+  "main": "api/bot.js",
+  "scripts": {
+    "dev": "node api/bot.js",
+    "start": "node api/bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
